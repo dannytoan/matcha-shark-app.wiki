@@ -17,3 +17,7 @@
 * R - View all reviews associated with an item
 * U - Update the user's own reviews' content and rating
 * D - Delete the user's own review
+
+## Bonus Features
+### * Order History
+### * Cart
