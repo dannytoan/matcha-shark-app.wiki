@@ -17,5 +17,11 @@ Matcha Powered is going to be inspired by ASOS' and Gymshark's UI.
 ## All Products Listings
 ![Screen Shot 2022-07-05 at 4 12 38 PM](https://user-images.githubusercontent.com/96567728/177431813-f79e9016-1731-4979-a231-dbb5831e56c3.png)
 
+## Cart
+![Screen Shot 2022-07-05 at 4 14 14 PM](https://user-images.githubusercontent.com/96567728/177431962-fe390cec-4d48-4140-a12b-0738b015c02a.png)
+
+## Order History
+![Screen Shot 2022-07-05 at 4 16 03 PM](https://user-images.githubusercontent.com/96567728/177432646-d52a6355-27bb-4452-965d-2b6f9d43f362.png)
+
 
 
