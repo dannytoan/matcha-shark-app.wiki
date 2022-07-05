@@ -26,8 +26,8 @@
 
 
 ***
-
-# **Products**
+# Minimal Viable Products:
+## **Products**
 * As a logged in user:
    * I am able to create a new product listing via a link:
      * The link redirects me to a page with a form to insert the necessary Product details.
@@ -39,7 +39,7 @@
    * If desired, I would be able to view certain pre-defined categories and all of its associated products.
 ***
 
-# **Reviews**
+## **Reviews**
 * As a logged in user:
    * I am able to create a new review on a Product's detail page.
      * I should be able to write my review via a text box.
@@ -47,15 +47,15 @@
 
 ***
 
-# Bonuses
+# Bonuses:
 
-# **Cart**
+## **Cart**
 * As a logged in user:
    * I am able to add products to my cart via an "Add to Cart" button on a Product's detail page.
      * I should be able to checkout.
      * When checked out, the order will be logged onto the Order History page.
 
-# **Order History**
+## **Order History**
 * I am able to view my past orders via the Order History page.
 * I am able to view the details of my order including: Product price, details, and overall order total.
 * Clicking the products will lead me to the Product detail page.
