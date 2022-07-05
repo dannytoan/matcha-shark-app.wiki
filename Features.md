@@ -19,5 +19,5 @@
 * D - Delete the user's own review
 
 ## Bonus Features
-### * Order History
-### * Cart
+### Order History
+### Cart
