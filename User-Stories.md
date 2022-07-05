@@ -25,5 +25,25 @@
   * After being logged out, we should be redirected to the homepage with my username prefilled in the input box value still there.
 
 
-
 ***
+
+# **Products**
+* As a logged in user:
+   * I am able to create a new product listing via a link:
+     * The link redirects me to a page with a form to insert the necessary Product details.
+     * There should be a "cancel" button that would redirect me to the "All Products" page.
+   * I am able to update my existing product postings via an "Edit Listing" button on the Product detail's page if I own the listing.
+     * There should be a form with my pre-defined Product information in where I edit them.
+     * I should be able to delete the listing via a "Delete Listing" button within this page.
+* I am able to view all product listings via an "All Products" page.
+   * If desired, I would be able to view certain pre-defined categories and all of its associated products.
+***
+
+# **Reviews**
+* As a logged in user:
+   * I am able to create a new review on a Product's detail page.
+     * I should be able to write my review via a text box.
+     * I should be able to submit a rating out of 5 stars and have an option to select if I would recommend this product to a friend or not.
+
+
+  
