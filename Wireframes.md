@@ -1,4 +1,4 @@
-Matcha Powered is going to be inspired by ASOS' and Gymshark's UI.
+Matcha Shark's UI is inspired by ASOS, Etsy, and Gymshark.
 
 ## Splash Page
 ![Screen Shot 2022-07-05 at 3 52 58 PM](https://user-images.githubusercontent.com/96567728/177429989-fc8a116e-35d9-4ad1-91ce-ff29cf636010.png)
