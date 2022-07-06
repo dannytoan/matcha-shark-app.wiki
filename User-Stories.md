@@ -34,7 +34,7 @@
      * There should be a "cancel" button that would redirect me to the "All Products" page.
    * I am able to update my existing product postings via an "Edit Listing" button on the Product detail's page if I own the listing.
      * There should be a form with my pre-defined Product information in where I edit them.
-     * I should be able to delete the listing via a "Delete Listing" button within this page.
+   * I should be able to delete the listing via a "Delete Listing" button when I view my review.
 * I am able to view all product listings via an "All Products" page.
    * If desired, I would be able to view certain pre-defined categories and all of its associated products.
 ***
@@ -44,7 +44,10 @@
    * I am able to create a new review on a Product's detail page.
      * I should be able to write my review via a text box.
      * I should be able to submit a rating out of 5 stars and have an option to select if I would recommend this product to a friend or not.
-
+   * I should be able to see all reviews made by myself and other users on product listing pages.
+   * There should be an ability to update existing reviews made by myself via an "edit review" button.
+     * The "edit review" button would direct me to a form with pre-defined values of my current existing review, where I can edit all those fields (title, description, rating, would recommend).
+   * There should be the ability to delete my own existing reviews via a "delete review" button.
 ***
 
 # Bonuses:
