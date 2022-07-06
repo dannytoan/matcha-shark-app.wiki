@@ -1,4 +1,5 @@
-![Screen Shot 2022-07-06 at 11 02 57 AM](https://user-images.githubusercontent.com/96567728/177614374-67126b16-45b5-4f35-a7f9-6775cf7a4195.png)
+![Screen Shot 2022-07-06 at 11 10 30 AM](https://user-images.githubusercontent.com/96567728/177615587-1fe25a3b-1417-44d2-8f49-5063a84d6503.png)
+
 
 ##  `users`
 
@@ -38,8 +39,9 @@
 | product_id | integer | not null |
 | user_id| integer | not null |
 | rating | int | not null |
-| recommend | boolean | not null |
+| title | string(50) | not null |
 | content | text | not null |
+| recommend | boolean | not null |
 | created_at | date | not null |
 | updated_at | date | not null |
 
