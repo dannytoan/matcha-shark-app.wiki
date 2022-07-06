@@ -1,4 +1,4 @@
-Matcha Shark's UI is inspired by ASOS, Etsy, and Gymshark.
+Matcha Shark's UI is inspired by [ASOS](https://www.asos.com/us/), [Etsy](https://www.etsy.com/), and [Gymshark](https://www.gymshark.com/).
 
 ## Splash Page
 ![Screen Shot 2022-07-05 at 3 52 58 PM](https://user-images.githubusercontent.com/96567728/177429989-fc8a116e-35d9-4ad1-91ce-ff29cf636010.png)
