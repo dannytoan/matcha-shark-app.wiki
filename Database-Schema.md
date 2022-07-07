@@ -22,6 +22,7 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
+| user_id | integer | not null |
 | inventory | integer | not null |
 | product_name| string(50) | not null |
 | price | float | not null |
